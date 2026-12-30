@@ -5,7 +5,7 @@ import Playgrounds
     
     print(scores)
     
-    for amount in scores {
-        print(amount)
+    for scoresButSeparately in scores {
+        print(scoresButSeparately)
     }
 }
